@@ -3,7 +3,7 @@
 # Topic: Draw 30x40 Building using Python
 import ezdxf
 
-# 1. Create new DXF file
+# 1. Create new DXF fileb 
 doc = ezdxf.new("R2010")
 msp = doc.modelspace()
 
