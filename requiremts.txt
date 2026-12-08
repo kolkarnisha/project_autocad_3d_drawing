@@ -1,0 +1,85 @@
+#requirements.txt
+pyautocad
+ezdxf
+numpy
+pandas
+matplotlib
+shapely
+pyvista
+vtk
+trimesh
+open3d
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+jinja2
+
+# AutoCAD & DXF
+pyautocad
+ezdxf
+
+# Maths & Data
+numpy
+pandas
+scipy
+
+# Geometry Processing
+shapely
+
+# Visualization
+matplotlib
+pyvista
+vtk
+open3d
+trimesh
+
+# 3D Mesh & Model Processing
+meshio
+
+# FastAPI Backend
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+jinja2
+
+# Validation
+pydantic
+
+# File Handling
+python-dotenv
+
+# Image Processing
+pillow
+
+# Websocket Real Time Updates
+websockets
+
+# API Requests
+requests
+
+# JSON Serialization
+orjson
+
+# Authentication
+python-jose
+passlib
+bcrypt
+
+# CORS
+fastapi[standard]
+
+# Logging
+loguru
+
+# Testing
+pytest
+
+# Building Information Modeling
+ifcopenshell
+
+# 3D Rendering Support
+pyglet
