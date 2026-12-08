@@ -1,0 +1,634 @@
+===========================
+PYTHON + AUTOCAD INTERVIEW questions
+===========================
+
+AUTOCAD & DXF QUESTIONS
+-----------------------
+
+1. What is AutoCAD?
+Answer:
+AutoCAD is a Computer Aided Design (CAD) software used to create 2D and 3D drawings such as buildings, roads, bridges, machine parts, factories, and engineering structures.
+
+2. What is the difference between 2D and 3D drawing?
+Answer:
+2D Drawing:
+- Length and Width
+- Flat view
+- House plans and layouts
+
+3D Drawing:
+- Length, Width and Height
+- Realistic model
+- Can view from different angles
+
+3. What is DXF?
+Answer:
+DXF stands for Drawing Exchange Format. It is a file format understood by AutoCAD. Python can create DXF files which AutoCAD opens as drawings.
+
+4. How does Python relate to AutoCAD?
+Answer:
+Python provides logic and automation, while AutoCAD performs drawing operations. Python creates DXF files and AutoCAD converts them into drawings.
+
+5. Why use Python with AutoCAD?
+Answer:
+- Faster drawing
+- Less manual work
+- Fewer mistakes
+- Bulk design generation
+- Automation support
+
+6. What is Parametric Design?
+Answer:
+Parametric Design means changing one value automatically updates the complete design.
+
+Example:
+length = 30
+Change to:
+length = 50
+Entire building updates automatically.
+
+7. What is Automation?
+Answer:
+Automation means performing tasks automatically using software instead of doing them manually.
+
+8. What is msp.add_line()?
+Answer:
+msp.add_line() tells AutoCAD to draw a line between two coordinate points.
+
+9. What are coordinates in AutoCAD?
+Answer:
+Coordinates locate objects in 3D space.
+
+X = Left to Right
+Y = Front to Back
+Z = Bottom to Top
+
+10. Why do industries prefer Python + AutoCAD?
+Answer:
+Because companies need engineers who can automate designs instead of drawing manually.
+
+--------------------------------------------------
+
+VARIABLES QUESTIONS
+-------------------
+
+11. What is a Variable?
+Answer:
+A variable is a name used to store data.
+
+Example:
+height = 20
+
+12. Why are variables important in AutoCAD?
+Answer:
+Variables store dimensions such as height, length, width, room size, floor count etc.
+
+13. What are the rules for creating variables?
+
+Answer:
+- Must start with a letter or underscore
+- Cannot start with numbers
+- Cannot contain spaces
+- Cannot contain special characters
+
+14. Difference between Variable and Data?
+
+Answer:
+Variable = Container
+Data = Value stored inside container
+
+Example:
+length = 20
+
+length -> Variable
+20 -> Data
+
+--------------------------------------------------
+
+DATA TYPES QUESTIONS
+--------------------
+
+15. What are Data Types?
+Answer:
+Data types define the type of value stored in variables.
+
+16. What are the main data types in Python?
+
+Answer:
+1. int
+2. float
+3. str
+4. bool
+
+17. What is Integer Data Type?
+
+Answer:
+Whole numbers.
+
+Examples:
+10
+100
+-5
+
+18. What is Float Data Type?
+
+Answer:
+Decimal numbers.
+
+Examples:
+10.5
+25.75
+
+19. What is String Data Type?
+
+Answer:
+Text values enclosed in quotes.
+
+Example:
+building = "Villa"
+
+20. What is Boolean Data Type?
+
+Answer:
+Stores True or False.
+
+--------------------------------------------------
+
+USER INPUT QUESTIONS
+--------------------
+
+21. What is User Input?
+
+Answer:
+User Input allows users to enter values during program execution.
+
+Example:
+length = int(input("Enter Length: "))
+
+22. Why are inputs useful in AutoCAD projects?
+
+Answer:
+Client dimensions can be entered anytime without modifying code.
+
+23. Difference between int(), float() and str()?
+
+Answer:
+int() -> Integer input
+float() -> Decimal input
+str() -> Text input
+
+--------------------------------------------------
+
+COMMENTS QUESTIONS
+------------------
+
+24. What is a Comment?
+
+Answer:
+Comments help humans understand code.
+
+25. Do comments affect program execution?
+
+Answer:
+No.
+
+26. Types of Comments?
+
+Answer:
+
+Single-Line:
+# This is comment
+
+Multi-Line:
+'''
+This is multiline comment
+'''
+
+--------------------------------------------------
+
+OPERATORS QUESTIONS
+-------------------
+
+27. What is an Operator?
+
+Answer:
+Operators perform calculations and comparisons.
+
+28. Arithmetic Operators?
+
+Answer:
++
+-
+*
+/
+%
+//
+**
+
+29. Comparison Operators?
+
+Answer:
+==
+!=
+>
+<
+>=
+<=
+
+30. Logical Operators?
+
+Answer:
+and
+or
+not
+
+31. Assignment Operators?
+
+Answer:
+=
++=
+-=
+*=
+/=
+
+32. Membership Operators?
+
+Answer:
+in
+not in
+
+33. Identity Operators?
+
+Answer:
+is
+is not
+
+34. Give AutoCAD example of Arithmetic Operator.
+
+Answer:
+Area = Length × Width
+
+35. Give AutoCAD example of Comparison Operator.
+
+Answer:
+Checking whether room height is greater than standard height.
+
+--------------------------------------------------
+
+CONDITIONAL STATEMENTS QUESTIONS
+--------------------------------
+
+36. What are Conditional Statements?
+
+Answer:
+Conditional statements help Python make decisions.
+
+37. Syntax of if condition.
+
+Answer:
+
+if condition:
+    code
+
+38. Difference between if, elif and else?
+
+Answer:
+if → First condition
+elif → Additional condition
+else → Default condition
+
+39. Real AutoCAD example of condition?
+
+Answer:
+If room length > 20:
+Draw Large Room
+
+Else:
+Draw Small Room
+
+40. Why are conditions important in automation?
+
+Answer:
+They help software make decisions automatically.
+
+--------------------------------------------------
+
+LOOPS QUESTIONS
+---------------
+
+41. What is a Loop?
+
+Answer:
+A loop repeats tasks automatically.
+
+42. Why use loops in AutoCAD?
+
+Answer:
+To create multiple objects without repeating code.
+
+43. What is For Loop?
+
+Answer:
+Used when the number of repetitions is known.
+
+44. What is While Loop?
+
+Answer:
+Used when repetitions are unknown.
+
+45. Example of For Loop.
+
+Answer:
+
+for floor in range(5):
+    print("Drawing Floor")
+
+46. Example of While Loop.
+
+Answer:
+
+while answer=="yes":
+    print("Create Room")
+
+47. What is range()?
+
+Answer:
+Generates a sequence of numbers.
+
+48. How can loops automate AutoCAD?
+
+Answer:
+Instead of drawing 100 pillars manually, loops can automatically create them.
+
+--------------------------------------------------
+
+FUNCTION QUESTIONS
+------------------
+
+49. What is a Function?
+
+Answer:
+A reusable block of code that performs a specific task.
+
+50. Why use functions?
+
+Answer:
+To avoid code repetition.
+
+51. Syntax of Function.
+
+Answer:
+
+def area():
+    pass
+
+52. What is return statement?
+
+Answer:
+Returns a value from a function.
+
+53. Difference between Parameter and Argument?
+
+Answer:
+
+Parameter:
+def room(length):
+
+Argument:
+room(20)
+
+54. Types of Arguments?
+
+Answer:
+1. Positional Arguments
+2. Keyword Arguments
+3. Default Arguments
+
+55. What is the benefit of functions in AutoCAD?
+
+Answer:
+One design can be reused multiple times.
+
+--------------------------------------------------
+
+OOPS QUESTIONS
+--------------
+
+56. What is OOPS?
+
+Answer:
+Object Oriented Programming System.
+
+57. What is a Class?
+
+Answer:
+A blueprint used to create objects.
+
+58. What is an Object?
+
+Answer:
+An instance of a class.
+
+59. Real-life example of Class and Object?
+
+Answer:
+Class = House Plan
+Object = Actual House
+
+60. What is Constructor?
+
+Answer:
+A special method that runs automatically when an object is created.
+
+61. What is __init__()?
+
+Answer:
+A constructor method used to initialize object data.
+
+62. What is self?
+
+Answer:
+Represents the current object.
+
+63. Why do we use self?
+
+Answer:
+To store and access object-specific data.
+
+64. Difference between Class and Object?
+
+Answer:
+Class = Blueprint
+Object = Actual Item
+
+65. What is Inheritance?
+
+Answer:
+Inheritance allows a child class to use properties and methods of a parent class.
+
+66. AutoCAD example of Inheritance?
+
+Answer:
+Building = Parent Class
+Villa = Child Class
+Apartment = Child Class
+
+67. What is Polymorphism?
+
+Answer:
+Same method name but different behavior.
+
+68. What is Encapsulation?
+
+Answer:
+Protecting data from direct access.
+
+69. What is Abstraction?
+
+Answer:
+Showing only important details and hiding complexity.
+
+70. Explain OOPS in one line.
+
+Answer:
+Create one blueprint and generate many similar objects.
+
+--------------------------------------------------
+
+SCENARIO QUESTIONS
+------------------
+
+71. Client wants 50 plots automatically. What will you use?
+
+Answer:
+Loops and Functions.
+
+72. Client changes building width. What should be changed?
+
+Answer:
+Only the variable value.
+
+73. Want 100 pillars automatically?
+
+Answer:
+Use For Loop.
+
+74. Want reusable room design?
+
+Answer:
+Use Function.
+
+75. Want many buildings from one template?
+
+Answer:
+Use Class and Objects.
+
+76. Want Villa to inherit Building features?
+
+Answer:
+Use Inheritance.
+
+77. Want secure dimensions that students cannot modify?
+
+Answer:
+Use Encapsulation.
+
+--------------------------------------------------
+
+CODING QUESTIONS
+----------------
+
+78. Write program to calculate area.
+
+length = 20
+width = 10
+area = length * width
+print(area)
+
+79. Check whether room is large or small.
+
+length = int(input())
+
+if length > 20:
+    print("Large Room")
+else:
+    print("Small Room")
+
+80. Print Drawing Floor 5 Times.
+
+for i in range(5):
+    print("Drawing Floor")
+
+81. Function to calculate area.
+
+def area(length, width):
+    return length * width
+
+print(area(10,20))
+
+82. Take Length and Width from User.
+
+length = int(input("Enter Length: "))
+width = int(input("Enter Width: "))
+
+print(length * width)
+
+83. Create Room Class.
+
+class Room:
+    def draw(self):
+        print("Room Drawn")
+
+r = Room()
+r.draw()
+
+84. Constructor Example.
+
+class Room:
+
+    def __init__(self,length):
+        self.length = length
+
+room1 = Room(10)
+
+85. Create 5 Floors.
+
+for floor in range(1,6):
+    print("Floor", floor)
+
+86. Membership Operator Example.
+
+data = [10,20,30]
+
+if 20 in data:
+    print("Found")
+
+--------------------------------------------------
+
+MOST IMPORTANT INTERVIEW QUESTIONS
+----------------------------------
+
+1. Tell me about yourself.
+2. What is AutoCAD?
+3. Difference between 2D and 3D?
+4. What is DXF?
+5. How does Python relate to AutoCAD?
+6. What is Automation?
+7. What is a Variable?
+8. What are Data Types?
+9. Difference between For Loop and While Loop?
+10. What is a Function?
+11. What is OOPS?
+12. What is a Class?
+13. What is an Object?
+14. What is Constructor (__init__)?
+15. What is Inheritance?
+16. What is Encapsulation?
+17. What is Abstraction?
+18. What is Polymorphism?
+19. Why are you learning Python with AutoCAD?
+20. Why should we hire you?
+
+====================================
+END OF PYTHON + AUTOCAD INTERVIEW BANK
+====================================
