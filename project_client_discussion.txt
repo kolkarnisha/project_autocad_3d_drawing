@@ -1,0 +1,529 @@
+==============================
+USER INPUTS (FROM FRONTEND)
+==============================
+
+PROJECT INFORMATION
+
+project_name: str
+project_description: str
+client_name: str
+project_location: str
+designer_name: str
+building_type: str
+
+Examples:
+"Residential Apartment"
+"Commercial Building"
+"Villa"
+"Hospital"
+"School"
+
+--------------------------------------------------
+
+BUILDING DIMENSIONS
+
+building_length: float = 30000.0      # mm
+building_width: float = 18000.0       # mm
+building_height: float                # mm
+number_of_floors: int = 6
+
+--------------------------------------------------
+
+STRUCTURAL PARAMETERS
+
+floor_height: float = 3050.0
+roof_height: float = 1000.0
+
+outer_wall_thickness: float = 230.0
+inner_wall_thickness: float = 115.0
+
+column_width: float = 450.0
+column_depth: float = 450.0
+
+beam_width: float = 300.0
+beam_depth: float = 450.0
+
+slab_thickness: float = 150.0
+
+--------------------------------------------------
+
+ROOM DIMENSIONS
+
+living_room_length: float
+living_room_width: float
+
+master_bedroom_length: float
+master_bedroom_width: float
+
+bedroom2_length: float
+bedroom2_width: float
+
+kitchen_length: float
+kitchen_width: float
+
+bathroom_length: float
+bathroom_width: float
+
+dining_length: float
+dining_width: float
+
+corridor_width: float
+
+--------------------------------------------------
+
+DOOR DIMENSIONS
+
+main_door_width: float = 1200
+main_door_height: float = 2100
+
+room_door_width: float = 900
+room_door_height: float = 2100
+
+bathroom_door_width: float = 750
+bathroom_door_height: float = 2100
+
+--------------------------------------------------
+
+WINDOW DIMENSIONS
+
+window_width: float = 1500
+window_height: float = 1200
+
+bedroom_window_width: float = 1200
+bedroom_window_height: float = 1200
+
+--------------------------------------------------
+
+STAIRCASE DETAILS
+
+stair_length: float = 5000
+stair_width: float = 3000
+
+stair_rise: float = 150
+stair_tread: float = 300
+
+landing_length: float = 1500
+
+--------------------------------------------------
+
+LIFT DIMENSIONS
+
+lift_length: float = 2000
+lift_width: float = 2000
+
+lift_shaft_length: float = 2500
+lift_shaft_width: float = 2500
+
+--------------------------------------------------
+
+PARKING DETAILS
+
+parking_slots: int
+
+parking_slot_length: float = 5000
+parking_slot_width: float = 2500
+
+visitor_parking: int
+
+--------------------------------------------------
+
+SITE DETAILS
+
+site_length: float
+site_width: float
+
+setback_front: float
+setback_rear: float
+setback_left: float
+setback_right: float
+
+--------------------------------------------------
+
+BALCONY DETAILS
+
+balcony_length: float
+balcony_width: float
+
+--------------------------------------------------
+
+FILE INPUTS
+
+floorplan_image: UploadFile
+reference_image: UploadFile
+dxf_reference_file: UploadFile
+
+====================================================
+AUTOMATICALLY GENERATED VARIABLES
+====================================================
+
+total_floor_area: float
+
+total_builtup_area: float
+
+total_wall_area: float
+
+total_wall_volume: float
+
+total_building_volume: float
+
+total_building_height: float
+
+total_room_area: float
+
+total_window_area: float
+
+total_door_area: float
+
+total_column_volume: float
+
+total_beam_volume: float
+
+total_slab_volume: float
+
+parking_area: float
+
+site_coverage_percentage: float
+
+FSI: float
+
+====================================================
+DATA TYPES USED
+====================================================
+
+str
+int
+float
+bool
+list
+tuple
+dict
+set
+datetime
+UploadFile
+
+====================================================
+IMPORTANT LISTS
+====================================================
+
+ROOMS = [
+    "Living Room",
+    "Kitchen",
+    "Dining",
+    "Master Bedroom",
+    "Bedroom 2",
+    "Bathroom",
+    "Lift",
+    "Staircase"
+]
+
+DOORS = []
+WINDOWS = []
+WALLS = []
+COLUMNS = []
+BEAMS = []
+
+====================================================
+IMPORTANT DICTIONARIES
+====================================================
+
+building_dimensions = {
+    "length":30000,
+    "width":18000,
+    "floors":6
+}
+
+room_coordinates = {}
+
+wall_coordinates = {}
+
+door_coordinates = {}
+
+window_coordinates = {}
+
+====================================================
+MATHEMATICAL CALCULATIONS
+====================================================
+
+1) TOTAL BUILDING HEIGHT
+
+total_building_height =
+(number_of_floors * floor_height)
++ roof_height
+
+Example:
+
+(6 × 3050) + 1000
+
+= 19300 mm
+
+--------------------------------------------------
+
+2) FLOOR AREA
+
+floor_area =
+building_length × building_width
+
+Example:
+
+30000 × 18000
+
+= 540000000 mm²
+
+--------------------------------------------------
+
+3) FLOOR AREA IN SQ METERS
+
+floor_area_m2 =
+floor_area / 1000000
+
+Example:
+
+540000000 ÷ 1000000
+
+= 540 m²
+
+--------------------------------------------------
+
+4) TOTAL BUILT-UP AREA
+
+builtup_area =
+floor_area_m2 × number_of_floors
+
+Example:
+
+540 × 6
+
+= 3240 m²
+
+--------------------------------------------------
+
+5) BUILDING PERIMETER
+
+perimeter =
+2 × (length + width)
+
+Example:
+
+2 × (30000 + 18000)
+
+= 96000 mm
+
+--------------------------------------------------
+
+6) OUTER WALL AREA
+
+wall_area =
+perimeter × total_building_height
+
+--------------------------------------------------
+
+7) OUTER WALL VOLUME
+
+wall_volume =
+wall_area × outer_wall_thickness
+
+--------------------------------------------------
+
+8) ROOM AREA
+
+room_area =
+room_length × room_width
+
+--------------------------------------------------
+
+9) DOOR AREA
+
+door_area =
+door_width × door_height
+
+--------------------------------------------------
+
+10) WINDOW AREA
+
+window_area =
+window_width × window_height
+
+--------------------------------------------------
+
+11) STAIR RISERS
+
+number_of_steps =
+floor_height / stair_rise
+
+Example:
+
+3050 / 150
+
+= 20 Steps
+
+--------------------------------------------------
+
+12) STAIR RUN
+
+stair_run =
+number_of_steps × stair_tread
+
+--------------------------------------------------
+
+13) COLUMN VOLUME
+
+column_volume =
+width × depth × height
+
+--------------------------------------------------
+
+14) BEAM VOLUME
+
+beam_volume =
+beam_width × beam_depth × beam_length
+
+--------------------------------------------------
+
+15) SLAB VOLUME
+
+slab_volume =
+floor_area × slab_thickness
+
+--------------------------------------------------
+
+16) BUILDING VOLUME
+
+building_volume =
+length × width × height
+
+--------------------------------------------------
+
+17) PARKING AREA
+
+parking_area =
+parking_slots ×
+(slot_length × slot_width)
+
+--------------------------------------------------
+
+18) SITE AREA
+
+site_area =
+site_length × site_width
+
+--------------------------------------------------
+
+19) SITE COVERAGE
+
+site_coverage =
+(builtup_area / site_area) × 100
+
+--------------------------------------------------
+
+20) FLOOR SPACE INDEX
+
+FSI =
+total_builtup_area / site_area
+
+====================================================
+DXF OPERATIONS
+====================================================
+
+Create Layers
+Create Walls
+Create Doors
+Create Windows
+Create Dimensions
+Create Room Labels
+Create Columns
+Create Beams
+Create Lift
+Create Staircase
+Create Site Boundary
+Export DXF
+
+Output:
+building.dxf
+
+====================================================
+3D OPERATIONS
+====================================================
+
+Create 2D Layout
+Extrude Walls
+Generate Slabs
+Generate Roof
+Generate Columns
+Generate Beams
+Generate Lift Shaft
+Generate Staircase
+Create Mesh
+Apply Materials
+Render Scene
+
+Outputs:
+
+building.obj
+building.stl
+building.glb
+
+====================================================
+IMAGE PROCESSING OPERATIONS
+====================================================
+
+Upload Image
+Convert To Grayscale
+Thresholding
+Contour Detection
+Wall Detection
+Room Detection
+Door Detection
+Window Detection
+
+Output:
+CAD Entities
+
+====================================================
+ZIP EXPORT OPERATIONS
+====================================================
+
+Collect Files
+
+building.dxf
+building.obj
+building.stl
+building.glb
+images
+reports
+metadata.json
+
+Compress Files
+
+Create:
+
+download_project.zip
+
+====================================================
+MAIN OUTPUT FILES
+====================================================
+
+building.dxf
+
+building.obj
+
+building.stl
+
+building.glb
+
+floorplan.png
+
+elevation_front.png
+
+elevation_rear.png
+
+elevation_left.png
+
+elevation_right.png
+
+section_view.png
+
+metadata.json
+
+project_report.pdf
+
+download_project.zip
