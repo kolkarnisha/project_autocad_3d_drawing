@@ -34,7 +34,7 @@ Answer:
 - Faster drawing
 - Less manual work
 - Fewer mistakes
-- Bulk design generation
+- Bulk design generation 
 - Automation support
 
 6. What is Parametric Design?
